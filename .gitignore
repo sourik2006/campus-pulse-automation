@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+campus_pulse.db
+*.db-journal
+dist/
+__pycache__/
+*.py[cod]
