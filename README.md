@@ -1,6 +1,8 @@
 CampusPulse Automation ⚡
 Smart Campus Energy Management & Automation System
 CampusPulse Automation is an AI/IoT-based energy-efficiency solution designed to monitor campus energy usage, automate consumption, and reduce unnecessary power wastage through intelligent control.
+
+
 🚀 Features
 - ⚡ Energy Usage Monitoring — Track campus energy consumption.
 - 🤖 Smart Automation — Automate energy usage based on campus activity and requirements.
@@ -8,23 +10,18 @@ CampusPulse Automation is an AI/IoT-based energy-efficiency solution designed to
 - 📊 Usage Insights — Understand energy-consumption patterns.
 - 🏫 Campus-focused Design — Built specifically around energy-management challenges in educational campuses.
 - 🔄 Intelligent Control — Support automated decisions for more efficient energy usage.
+
+
 🎯 Problem
 Large campuses contain classrooms, laboratories, offices, corridors, and other facilities that consume significant amounts of electricity. Manual control can lead to lights, fans, AC systems, and other equipment remaining active when they are not required.
 CampusPulse Automation aims to address this problem by combining IoT-based monitoring and intelligent automation to make campus energy consumption more efficient.
+
+
 💡 Solution
 The system monitors energy usage and uses automation to help control consumption according to campus requirements.
-The overall concept is:
-Campus Energy Usage
-        ↓
-   IoT Monitoring
-        ↓
- Usage Data & Patterns
-        ↓
- Intelligent Automation
-        ↓
- Optimized Energy Consumption
-        ↓
- Reduced Power Wastage
+
+
+
 🏗️ System Overview
 CampusPulse Automation consists of three major components:
 1. Monitoring
